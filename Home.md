@@ -48,7 +48,7 @@ RingBuffer的序号，指向下一个可用的元素
 
    > 这里牵扯到效率问题：disruptor初始化的时候，会调用Event工厂，对ringBuffer进行内存的提前分配
    >
-   > GC产频率会降低
+   > GC产生频率会降低
 
 3. 定义EventHandler（消费者），处理容器中的元素
 
